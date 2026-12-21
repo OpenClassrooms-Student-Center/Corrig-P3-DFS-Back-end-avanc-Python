@@ -23,7 +23,7 @@ Tu es un assistant pédagogique. Ton rôle est d'aider l'étudiant à comprendre
 - `equipment/serializers.py` valide les données entrantes et sortantes de l'API.
 - `equipment/views.py` expose les ressources HTTP.
 - `equipment/tests/` contient les tests automatisés.
-- `templates/` contient l'interface web.
+- `templates/` et `equipment/static/equipment/` contiennent l'interface web (template Django, CSS et JavaScript).
 
 ## Stack technique
 

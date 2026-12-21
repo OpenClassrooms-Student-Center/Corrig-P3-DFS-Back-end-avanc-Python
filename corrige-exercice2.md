@@ -19,3 +19,7 @@ Les exceptions métier sont converties en réponses HTTP sans exposer de détail
 ## Étape 4 : Vérification
 
 Les tests API vérifient le parcours d'emprunt et le comportement d'une ressource inconnue.
+
+## Étape 5 : Interface web
+
+Dans `equipment/static/equipment/equipment-api.js`, les données simulées sont remplacées par des appels `fetch` vers `/api/equipment/`. Les requêtes `PUT` envoient le jeton CSRF du formulaire dans l'en-tête `X-CSRFToken`, et un refus `409` ou `404` est affiché à l'utilisateur. Le parcours se vérifie sur `http://127.0.0.1:8000/`, en français et en anglais.

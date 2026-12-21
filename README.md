@@ -1,6 +1,6 @@
 # EquipIT
 
-EquipIT is a Django web application for consulting and lending IT equipment. It provides a REST API for equipment listing and lending operations, plus an interface ready to consume the API.
+EquipIT is a Django web application for consulting and lending IT equipment. It provides a REST API for equipment listing and lending operations, plus a web interface served at the root URL, which calls the API.
 
 ## Prerequisites
 
@@ -25,7 +25,7 @@ uv run python manage.py createsuperuser
 uv run python manage.py runserver
 ```
 
-API documentation is available at `/docs/` and the OpenAPI schema at `/schema/`.
+The web interface is available at `http://127.0.0.1:8000/`. It lists the equipment stored in the database: add some in the admin site at `/admin/`. API documentation is available at `/docs/` and the OpenAPI schema at `/schema/`.
 
 ## API
 
@@ -41,7 +41,8 @@ API documentation is available at `/docs/` and the OpenAPI schema at `/schema/`.
 - `equipment/serializers.py`: API input and output validation
 - `equipment/views.py`: HTTP API layer
 - `equipment/tests/`: automated tests
-- `templates/`: web interface templates
+- `templates/`: web interface template
+- `equipment/static/equipment/`: stylesheet and JavaScript of the web interface
 
 ## Tests and quality
 
