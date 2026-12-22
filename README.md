@@ -16,6 +16,7 @@ SQLite is used automatically for local development when `DATABASE_URL` is not de
 uv sync
 cp .env.example .env
 uv run python manage.py migrate
+uv run python manage.py loaddata demo
 uv run python manage.py createsuperuser
 ```
 
@@ -25,7 +26,7 @@ uv run python manage.py createsuperuser
 uv run python manage.py runserver
 ```
 
-The web interface is available at `http://127.0.0.1:8000/`. It lists the equipment stored in the database: add some in the admin site at `/admin/`. API documentation is available at `/docs/` and the OpenAPI schema at `/schema/`.
+The web interface is available at `http://127.0.0.1:8000/`. It lists the equipment stored in the database. `loaddata demo` creates four sample items; more can be added in the admin site at `/admin/`. API documentation is available at `/docs/` and the OpenAPI schema at `/schema/`.
 
 ## API
 

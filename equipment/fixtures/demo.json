@@ -1,0 +1,54 @@
+[
+  {
+    "model": "equipment.equipment",
+    "pk": 1,
+    "fields": {
+      "name": "Dell Latitude 7450",
+      "category": "Ordinateur portable",
+      "is_available": true,
+      "borrower_first_name": "",
+      "borrower_last_name": "",
+      "borrowed_at": null,
+      "returned_at": null
+    }
+  },
+  {
+    "model": "equipment.equipment",
+    "pk": 2,
+    "fields": {
+      "name": "LG UltraFine 27\"",
+      "category": "Écran",
+      "is_available": true,
+      "borrower_first_name": "",
+      "borrower_last_name": "",
+      "borrowed_at": null,
+      "returned_at": null
+    }
+  },
+  {
+    "model": "equipment.equipment",
+    "pk": 3,
+    "fields": {
+      "name": "Logitech MX Keys",
+      "category": "Clavier",
+      "is_available": true,
+      "borrower_first_name": "",
+      "borrower_last_name": "",
+      "borrowed_at": null,
+      "returned_at": null
+    }
+  },
+  {
+    "model": "equipment.equipment",
+    "pk": 4,
+    "fields": {
+      "name": "Jabra Evolve2 65",
+      "category": "Casque",
+      "is_available": true,
+      "borrower_first_name": "",
+      "borrower_last_name": "",
+      "borrowed_at": null,
+      "returned_at": null
+    }
+  }
+]
